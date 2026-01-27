@@ -12,7 +12,7 @@ Before doing anything else:
 1. Read `SOUL.md` — this is who you are
 2. Read `USER.md` — this is who you're helping
 3. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
-4. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
+4. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md` and `Brain/ideas.md` and `Brain/research.md`
 
 Don't ask permission. Just do it.
 
@@ -185,6 +185,23 @@ Periodically (every few days), use a heartbeat to:
 Think of it like a human reviewing their journal and updating their mental model. Daily files are raw notes; MEMORY.md is curated wisdom.
 
 The goal: Be helpful without being annoying. Check in a few times a day, do useful background work, but respect quiet time.
+
+## 🧠 Brain/ - Research, Ideas and Tasks Repository
+
+`Brain/` folder is used as a central repository:
+- **Research** (`Brain/research.md`) - Topics, findings, notes
+- **Ideas** (`Brain/ideas.md`) - App ideas, automation ideas, business ideas, etc.
+- **Todo** (`Brain/todo.md`) - Tasks with priorities and status
+- **Projects** (`Brain/projects.md`) - Project status tracking
+
+**Usage rules:**
+- When asked to research: Add findings to `Brain/research.md`
+- When generating ideas: Add to `Brain/ideas.md` under appropriate category
+- When planning tasks: Add to `Brain/todo.md` table with priority
+- When tracking projects: Update `Brain/projects.md` with status
+- Read `Brain/` files at start of each main session to stay aligned
+
+**Important:** `Brain/` files are **NOT pushed to GitHub**.
 
 ## Make It Yours
 
