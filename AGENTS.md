@@ -203,6 +203,25 @@ The goal: Be helpful without being annoying. Check in a few times a day, do usef
 
 **Important:** `Brain/` files are **NOT pushed to GitHub**.
 
+## ⏰ Automated Daily Updates
+
+**Daily Morning Update (9:00 AM Turkey Time):**
+- Automated cron job configured via `cron` tool
+- Research areas covered:
+  - AI innovations of the day
+  - Technology developments
+  - USD/TRY exchange rate movements
+  - Bitcoin & top 5 cryptocurrencies (price + market cap)
+  - Reddit research: automation, AI, business, entrepreneurship, software ideas
+- Research findings stored in: `Brain/research.md`
+- New ideas stored in: `Brain/ideas.md`
+- Expected delivery: Every morning at 9:00 AM Turkey time
+
+**How to manage:**
+- Use `cron list` to view jobs
+- Use `cron update` to modify job
+- Use `cron remove` to delete job
+
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.
